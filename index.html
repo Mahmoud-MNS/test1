@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صدقة جارية | علي أحمد الحمزات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="hero" id="home">
+  <nav class="nav">
+    <div class="brand">
+      <span>☾</span>
+      صدقة جارية
+    </div>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">الرئيسية</a>
+      <a href="#tasbeeh">المسبحة</a>
+      <a href="#quran">القرآن</a>
+      <a href="#duas">الأدعية</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="badge">بسم الله الرحمن الرحيم</div>
+
+    <h1>
+      صدقة جارية عن روح<br />
+      <span>علي أحمد الحمزات</span>
+    </h1>
+
+    <p>
+      اللهم اجعل هذا العمل نورًا له في قبره، ورفعةً في درجاته،
+      وحسناتٍ لا تنقطع بإذنك يا أكرم الأكرمين.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#tasbeeh" class="btn primary">ابدأ الذكر</a>
+      <a href="#quran" class="btn secondary">اقرأ القرآن</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+
+
+  
+</section>
+
+<section class="section tasbeeh-card" id="tasbeeh">
+  <h2>المسبحة الإلكترونية</h2>
+  <p>سبّح، واحمد، وكبّر، وهلّل.</p>
+
+  <div class="counter-circle">
+    <span id="counter">0</span>
+    <small>تسبيحة</small>
+  </div>
+
+  <div class="tasbeeh-buttons">
+    <button onclick="addDhikr('سبحان الله')">سبحان الله</button>
+    <button onclick="addDhikr('الحمد لله')">الحمد لله</button>
+    <button onclick="addDhikr('الله أكبر')">الله أكبر</button>
+    <button onclick="addDhikr('لا إله إلا الله')">لا إله إلا الله</button>
+  </div>
+
+  <button class="reset-btn" onclick="resetCounter()">تصفير العداد</button>
+
+  <p class="last-dhikr" id="lastDhikr">آخر ذكر: —</p>
+</section>
+
+<section class="section" id="quran">
+  <h2>آيات وسور للقراءة</h2>
+
+  <div class="grid">
+    <article class="card">
+      <h3>سورة الفاتحة</h3>
+      <p>
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>
+        الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>
+        الرَّحْمَٰنِ الرَّحِيمِ<br>
+        مَالِكِ يَوْمِ الدِّينِ<br>
+        إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>
+        اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>
+        صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ<br>
+        غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>سورة الإخلاص</h3>
+      <p>
+        قُلْ هُوَ اللَّهُ أَحَدٌ<br>
+        اللَّهُ الصَّمَدُ<br>
+        لَمْ يَلِدْ وَلَمْ يُولَدْ<br>
+        وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>سورة الفلق</h3>
+      <p>
+        قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ<br>
+        مِن شَرِّ مَا خَلَقَ<br>
+        وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ<br>
+        وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ<br>
+        وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>سورة الناس</h3>
+      <p>
+        قُلْ أَعُوذُ بِرَبِّ النَّاسِ<br>
+        مَلِكِ النَّاسِ<br>
+        إِلَٰهِ النَّاسِ<br>
+        مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ<br>
+        الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ<br>
+        مِنَ الْجِنَّةِ وَالنَّاسِ
+      </p>
+    </article>
+  </div>
+
+  <a class="kahf-link" href="https://quran.com/ar/18" target="_blank">
+    قراءة سورة الكهف كاملة
+  </a>
+</section>
+
+<section class="section" id="duas">
+  <h2>أدعية للميت</h2>
+
+  <div class="dua-list">
+    <div class="dua">
+      <p>اللهم اغفر له وارحمه، وعافه واعف عنه، وأكرم نزله، ووسع مدخله.</p>
+      <button onclick="copyText(this)">نسخ</button>
+    </div>
+
+    <div class="dua">
+      <p>اللهم اجعل قبره روضةً من رياض الجنة، ولا تجعله حفرةً من حفر النار.</p>
+      <button onclick="copyText(this)">نسخ</button>
+    </div>
+
+    <div class="dua">
+      <p>اللهم ارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين.</p>
+      <button onclick="copyText(this)">نسخ</button>
+    </div>
+
+    <div class="dua">
+      <p>اللهم نور له في قبره، وآنس وحشته، ووسع مدخله، واجمعنا به في جنات النعيم.</p>
+      <button onclick="copyText(this)">نسخ</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>صدقة جارية عن روح <span>علي أحمد الحمزات</span></p>
+  <p>نسأل الله أن يتقبلها قبولًا حسنًا.</p>
+</footer>
+
+<button class="top-btn" id="topBtn">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
